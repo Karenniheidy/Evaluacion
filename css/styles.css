@@ -1,0 +1,467 @@
+/* ==========================================================================
+   1. VARIABLES DE DISEÑO PREMIUM (Paleta Pastel Profesional Femenina)
+   ========================================================================== */
+:root {
+    --bg-main: #fbf9fe;
+    --text-main: #2b2333;
+    --text-muted: #6b5d75;
+    --pastel-pink: #f472b6;
+    --pastel-purple: #a78bfa;
+    --accent-soft: #fdf2f8;
+    --card-background: #ffffff;
+    --border-color: rgba(167, 139, 250, 0.15);
+    --apple-radius: 18px;
+    --transition-smooth: all 0.4s cubic-bezier(0.16, 1, 0.3, 1);
+}
+
+/* Reset Profesional Box Model */
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+html {
+    scroll-behavior: smooth;
+}
+
+body {
+    font-family: -apple-system, BlinkMacSystemFont, "SF Pro Text", "Segoe UI", Roboto, Arial, sans-serif;
+    background-color: var(--bg-main);
+    color: var(--text-main);
+    line-height: 1.6;
+    padding: 16px;
+    -webkit-font-smoothing: antialiased;
+}
+
+/* ==========================================================================
+   2. TRADUCCIÓN Y TOP BAR
+   ========================================================================== */
+.lang-container {
+    display: flex;
+    justify-content: flex-end;
+    align-items: center;
+    gap: 8px;
+    max-width: 1100px;
+    margin: 0 auto 15px auto;
+}
+
+.lang-label {
+    font-size: 0.85rem;
+    color: var(--text-muted);
+    font-weight: 500;
+}
+
+#language-picker {
+    padding: 6px 12px;
+    border-radius: 10px;
+    border: 1px solid var(--border-color);
+    background-color: var(--card-background);
+    color: var(--text-main);
+    font-size: 0.85rem;
+    cursor: pointer;
+    outline: none;
+}
+
+/* ==========================================================================
+   3. HERO HEADER (Elegante y Bien Centrado)
+   ========================================================================== */
+.hero-header {
+    background: linear-gradient(135deg, #fff1f2 0%, #f5f3ff 100%);
+    border: 1px solid var(--border-color);
+    border-radius: var(--apple-radius);
+    padding: 60px 20px;
+    text-align: center;
+    max-width: 1100px;
+    margin: 0 auto 30px auto;
+}
+
+.hero-header h1 {
+    font-size: 2.4rem;
+    font-weight: 800;
+    letter-spacing: -0.03em;
+    color: #1e112c;
+    margin-bottom: 8px;
+}
+
+.tagline {
+    font-size: 1.1rem;
+    color: var(--text-muted);
+    font-weight: 400;
+    letter-spacing: 0.05em;
+    text-transform: uppercase;
+    font-size: 0.9rem;
+    margin-bottom: 30px;
+}
+
+.main-nav {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    gap: 15px;
+    flex-wrap: wrap;
+}
+
+.main-nav a {
+    text-decoration: none;
+    color: var(--text-main);
+    font-weight: 500;
+    font-size: 0.95rem;
+    padding: 8px 20px;
+    border-radius: 12px;
+    transition: var(--transition-smooth);
+}
+
+.main-nav a:hover {
+    background-color: rgba(167, 139, 250, 0.1);
+    color: var(--pastel-purple);
+}
+
+.main-nav .cv-cta {
+    background-color: var(--text-main);
+    color: white;
+}
+
+.main-nav .cv-cta:hover {
+    background-color: #42334d;
+    color: white;
+}
+
+/* ==========================================================================
+   4. GALERÍA DE ARTE REFINADA (Mobile First)
+   ========================================================================== */
+.art-showcase {
+    max-width: 1100px;
+    margin: 0 auto 40px auto;
+}
+
+.art-wrapper {
+    display: flex;
+    flex-direction: column;
+    gap: 20px;
+}
+
+.art-item {
+    position: relative;
+    border-radius: var(--apple-radius);
+    overflow: hidden;
+    height: 240px;
+    border: 1px solid var(--border-color);
+}
+
+.art-item img {
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+    transition: var(--transition-smooth);
+}
+
+.art-item:hover img {
+    transform: scale(1.03);
+}
+
+.art-overlay {
+    position: absolute;
+    bottom: 0;
+    left: 0;
+    right: 0;
+    background: linear-gradient(transparent, rgba(0,0,0,0.6));
+    padding: 20px;
+    color: white;
+    font-size: 0.9rem;
+    font-weight: 500;
+}
+
+/* ==========================================================================
+   5. CONTENEDORES Y ESTRUCTURA SEMÁNTICA
+   ========================================================================== */
+.section-container {
+    max-width: 1100px;
+    margin: 0 auto 50px auto;
+}
+
+.section-container h2 {
+    font-size: 1.7rem;
+    font-weight: 700;
+    margin-bottom: 24px;
+    letter-spacing: -0.02em;
+}
+
+.about-card {
+    background-color: var(--card-background);
+    border: 1px solid var(--border-color);
+    padding: 35px 25px;
+    border-radius: var(--apple-radius);
+    box-shadow: 0 4px 20px rgba(167, 139, 250, 0.03);
+}
+
+.about-card p {
+    color: var(--text-muted);
+    font-size: 1.05rem;
+}
+
+/* ==========================================================================
+   6. GRID DE TRABAJO (Mobile First a Desktop Grid)
+   ========================================================================== */
+.work-grid {
+    display: flex;
+    flex-direction: column;
+    gap: 24px;
+}
+
+.portfolio-card {
+    background-color: var(--card-background);
+    border: 1px solid var(--border-color);
+    border-radius: var(--apple-radius);
+    text-decoration: none;
+    color: inherit;
+    overflow: hidden;
+    display: flex;
+    flex-direction: column;
+    transition: var(--transition-smooth);
+    box-shadow: 0 4px 25px rgba(0, 0, 0, 0.01);
+}
+
+.portfolio-card:hover {
+    transform: translateY(-4px);
+    box-shadow: 0 12px 30px rgba(167, 139, 250, 0.08);
+    border-color: var(--pastel-purple);
+}
+
+.card-img-holder {
+    height: 220px;
+    overflow: hidden;
+}
+
+.card-img-holder img {
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+}
+
+.card-info {
+    padding: 24px;
+}
+
+.card-info h3 {
+    font-size: 1.3rem;
+    margin-bottom: 8px;
+    color: #1e112c;
+}
+
+.card-info p {
+    color: var(--text-muted);
+    font-size: 0.95rem;
+    margin-bottom: 16px;
+}
+
+.card-tag {
+    display: inline-block;
+    background-color: var(--accent-soft);
+    color: var(--pastel-pink);
+    padding: 4px 12px;
+    border-radius: 20px;
+    font-size: 0.8rem;
+    font-weight: 600;
+}
+
+/* ==========================================================================
+   7. CV INTEGRADO (Tablas y Formularios Premium)
+   ========================================================================== */
+.cv-box {
+    background-color: var(--card-background);
+    border: 1px solid var(--border-color);
+    border-radius: var(--apple-radius);
+    padding: 40px 25px;
+    max-width: 850px;
+    margin: 0 auto;
+}
+
+.btn-back {
+    display: inline-block;
+    text-decoration: none;
+    background-color: var(--accent-soft);
+    color: var(--text-main);
+    padding: 8px 16px;
+    border-radius: 10px;
+    font-size: 0.9rem;
+    font-weight: 500;
+    margin-bottom: 30px;
+    transition: var(--transition-smooth);
+}
+
+.btn-back:hover {
+    background-color: #fae8ff;
+}
+
+.profile-avatar {
+    width: 110px;
+    height: 110px;
+    border-radius: 50%;
+    object-fit: cover;
+    display: block;
+    margin: 0 auto 20px auto;
+    border: 3px solid var(--pastel-purple);
+}
+
+.cv-index {
+    background-color: var(--bg-main);
+    padding: 20px;
+    border-radius: 12px;
+    margin: 25px 0;
+}
+
+.cv-index ul {
+    list-style-type: none;
+    padding-left: 0;
+    margin-top: 10px;
+}
+
+.cv-index li {
+    margin-bottom: 8px;
+}
+
+.cv-index a {
+    color: var(--pastel-purple);
+    text-decoration: none;
+    font-weight: 500;
+}
+
+.table-responsive {
+    overflow-x: auto;
+    margin: 20px 0;
+}
+
+table {
+    width: 100%;
+    border-collapse: collapse;
+}
+
+th, td {
+    padding: 14px;
+    text-align: left;
+    font-size: 0.95rem;
+}
+
+th {
+    background-color: var(--accent-soft);
+    color: var(--text-main);
+    font-weight: 600;
+    border-bottom: 2px solid var(--border-color);
+}
+
+td {
+    border-bottom: 1px solid rgba(0,0,0,0.04);
+    color: var(--text-muted);
+}
+
+.contact-form-premium {
+    display: flex;
+    flex-direction: column;
+    gap: 14px;
+    margin-top: 20px;
+}
+
+.contact-form-premium input, .contact-form-premium textarea {
+    width: 100%;
+    padding: 14px;
+    border-radius: 12px;
+    border: 1px solid var(--border-color);
+    background-color: var(--bg-main);
+    font-family: inherit;
+    color: var(--text-main);
+    outline: none;
+    transition: var(--transition-smooth);
+}
+
+.contact-form-premium input:focus, .contact-form-premium textarea:focus {
+    border-color: var(--pastel-pink);
+    background-color: white;
+    box-shadow: 0 0 0 4px rgba(244, 114, 182, 0.1);
+}
+
+.btn-submit-premium {
+    background-color: var(--text-main);
+    color: white;
+    padding: 14px;
+    border: none;
+    border-radius: 12px;
+    font-size: 1rem;
+    font-weight: 600;
+    cursor: pointer;
+    transition: var(--transition-smooth);
+}
+
+.btn-submit-premium:hover {
+    background-color: var(--pastel-purple);
+}
+
+/* ==========================================================================
+   8. CORPORATE FOOTER
+   ========================================================================== */
+.footer-corporate {
+    border-top: 1px solid var(--border-color);
+    margin-top: 60px;
+    padding: 30px 0;
+}
+
+.footer-inner {
+    max-width: 1100px;
+    margin: 0 auto;
+    display: flex;
+    flex-direction: column;
+    gap: 10px;
+    align-items: center;
+    text-align: center;
+}
+
+.program-info {
+    font-size: 0.9rem;
+    font-weight: 500;
+    color: var(--text-main);
+}
+
+.copyright {
+    font-size: 0.8rem;
+    color: var(--text-muted);
+}
+
+/* ==========================================================================
+   9. MEDIA QUERIES (Estrategia Responsiva Inteligente)
+   ========================================================================== */
+@media (min-width: 768px) {
+    body {
+        padding: 40px;
+    }
+
+    .hero-header {
+        padding: 80px 40px;
+    }
+
+    .hero-header h1 {
+        font-size: 3.2rem;
+    }
+
+    .art-wrapper {
+        flex-direction: row;
+    }
+
+    .art-item {
+        flex: 1;
+        height: 320px;
+    }
+
+    .work-grid {
+        display: grid;
+        grid-template-columns: repeat(3, 1fr); /* Estructura CSS Grid Perfecta */
+        gap: 24px;
+    }
+
+    .portfolio-card {
+        height: 100%;
+    }
+
+    .cv-box {
+        padding: 50px;
+    }
+}

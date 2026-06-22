@@ -1,0 +1,131 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Karen Niheidy Pastás Valencia | Portafolio UX/UI & Fullstack</title>
+    <link rel="stylesheet" href="css/styles.css">
+</head>
+<body>
+
+    <!-- Selector de idiomas premium -->
+    <div class="lang-container">
+        <span class="lang-label">🌐 Language:</span>
+        <select id="language-picker" onchange="alert('Idioma cambiado / Language shifted: ' + this.value)">
+            <option value="es">🇨🇴 Español</option>
+            <option value="en">🇬🇧 English</option>
+            <option value="de">🇩🇪 Deutsch</option>
+            <option value="fr">🇫🇷 Français</option>
+            <option value="it">🇮🇹 Italiano</option>
+            <option value="ar">🇦🇪 العربية</option>
+            <option value="zh">🇨🇳 简体中文</option>
+        </select>
+    </div>
+
+    <!-- Encabezado estilo minimalista apple -->
+    <header class="hero-header">
+        <div class="hero-content">
+            <h1>Karen Niheidy Pastás Valencia</h1>
+            <p class="tagline">Fullstack Developer &amp; UX/UI Designer</p>
+            <nav class="main-nav">
+                <a href="#about">Sobre mí</a>
+                <a href="#work">Mi trabajo</a>
+                <a href="#contact-main">Contacto</a>
+                <a href="views/cv.html" class="cv-cta">Ver CV Completo</a>
+            </nav>
+        </div>
+    </header>
+
+    <!-- Galería artística refinada -->
+    <section class="art-showcase">
+        <div class="art-wrapper">
+            <div class="art-item">
+                <img src="https://images.unsplash.com/photo-1579783902614-a3fb3927b6a5?q=80&w=600&auto=format&fit=crop" alt="Claude Monet Inspiración">
+                <div class="art-overlay"><span>Inspiración Visual — Claude Monet</span></div>
+            </div>
+            <div class="art-item">
+                <img src="https://images.unsplash.com/photo-1580136579312-94651dfd596d?q=80&w=600&auto=format&fit=crop" alt="La Joven de la Perla">
+                <div class="art-overlay"><span>Detalle Estético — La Joven de la Perla</span></div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Sobre mí -->
+    <main id="about" class="section-container">
+        <div class="about-card">
+            <h2>Sobre mí</h2>
+            <p>Tengo 26 años y soy una apasionada por el mundo de la tecnología. Como Diseñadora UX/UI y Desarrolladora Fullstack junior, fusiono la sensibilidad estética con arquitecturas de software robustas. Mi enfoque metodológico prioriza la semántica impecable, el diseño responsivo *Mobile First* y interfaces limpias que generen experiencias de usuario memorables.</p>
+        </div>
+    </main>
+
+    <!-- Sección de proyectos (Nombres reales de proyectos) -->
+    <section id="work" class="section-container">
+        <h2>Mi trabajo</h2>
+        <div class="work-grid">
+            
+            <!-- Tarjeta 1: NeuroSync Pulse -->
+            <a href="views/neurosync.html" class="portfolio-card">
+                <div class="card-img-holder">
+                    <img src="https://images.unsplash.com/photo-1507238691740-187a5b1d37b8?q=80&w=600&auto=format&fit=crop" alt="NeuroSync Pulse">
+                </div>
+                <div class="card-info">
+                    <h3>NeuroSync Pulse</h3>
+                    <p>Ecosistema digital enfocado en interfaces neuronales interactivas y visualización de datos.</p>
+                    <span class="card-tag">UX/UI • Frontend</span>
+                </div>
+            </a>
+
+            <!-- Tarjeta 2: Moociverse -->
+            <a href="views/moociverse.html" class="portfolio-card">
+                <div class="card-img-holder">
+                    <img src="https://images.unsplash.com/photo-1551288049-bebda4e38f71?q=80&w=600&auto=format&fit=crop" alt="Moociverse">
+                </div>
+                <div class="card-info">
+                    <h3>Moociverse</h3>
+                    <p>Plataforma inmersiva e interactiva de aprendizaje virtual y desarrollo colaborativo.</p>
+                    <span class="card-tag">Fullstack • Web Architecture</span>
+                </div>
+            </a>
+
+            <!-- Tarjeta 3: Birkin marketing analytics -->
+            <a href="views/birkin.html" class="portfolio-card">
+                <div class="card-img-holder">
+                    <img src="https://images.unsplash.com/photo-1460925895917-afdab827c52f?q=80&w=600&auto=format&fit=crop" alt="Birkin Analytics">
+                </div>
+                <div class="card-info">
+                    <h3>Birkin Analytics</h3>
+                    <p>Dashboard estratégico premium de métricas comerciales y posicionamiento de marcas de lujo.</p>
+                    <span class="card-tag">Data Vis • UX Research</span>
+                </div>
+            </a>
+
+        </div>
+    </section>
+
+    <!-- Sección de contacto directo integrada -->
+    <section id="contact-main" class="section-container">
+        <div class="about-card" style="max-width: 650px; margin: 0 auto;">
+            <h2 style="text-align: center; margin-bottom: 10px;">Contacto</h2>
+            <p style="text-align: center; font-size: 0.95rem; color: var(--text-muted); margin-bottom: 25px;">
+                ¿Tienes un proyecto en mente? Déjame un mensaje.
+            </p>
+            
+            <form class="contact-form-premium" action="#" method="POST" onsubmit="event.preventDefault(); alert('¡Mensaje enviado con éxito a Karen Pastás!');">
+                <input type="text" placeholder="Nombre" required>
+                <input type="email" placeholder="Correo electrónico" required>
+                <textarea rows="4" placeholder="Requerimientos del proyecto" required></textarea>
+                <button type="submit" class="btn-submit-premium" style="width: 100%;">Enviar mensaje</button>
+            </form>
+        </div>
+    </section>
+
+    <!-- Footer ADSO -->
+    <footer class="footer-corporate">
+        <div class="footer-inner">
+            <p class="program-info">Análisis y Desarrollo de Software</p>
+            <p class="copyright">© 2026 Karen Niheidy Pastás Valencia. Todos los derechos reservados.</p>
+        </div>
+    </footer>
+
+</body>
+</html>

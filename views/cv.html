@@ -1,0 +1,96 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Curriculum Vitae — Karen Niheidy Pastás Valencia</title>
+    <link rel="stylesheet" href="../css/styles.css">
+</head>
+<body>
+
+    <main class="cv-box" style="margin-top: 20px;">
+        <!-- Requisito Mandatorio: Botón de retorno limpio -->
+        <a href="../index.html" class="btn-back">← Volver al inicio</a>
+
+        <!-- Foto de perfil remota de alta fidelidad -->
+        <img src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSF2ahdIyw81SM3l_KJcNoa5ai6I7K6zCpxm19UlBrtt5pLKNJ3GBrCI80p&s=10" alt="Karen Niheidy Pastás Valencia" class="profile-avatar">
+
+        <h1 style="text-align: center; font-size: 2.1rem; margin-bottom: 6px;">Karen Niheidy Pastás Valencia</h1>
+        <p style="text-align: center; color: var(--pastel-purple); font-weight: 600; font-size: 0.95rem; text-transform: uppercase; letter-spacing: 0.05em; margin-bottom: 30px;">Fullstack Developer &amp; UX/UI Designer Senior Candidate</p>
+
+        <!-- Requisito: Menú de lista para enlaces de navegación interna del CV -->
+        <nav class="cv-index">
+            <p><strong>Índice estructurado del currículum:</strong></p>
+            <ul>
+                <li><a href="#perfil">1. Perfil profesional y estudios realizados</a></li>
+                <li><a href="#experiencia">2. Experiencia laboral en desarrollo</a></li>
+                <li><a href="#contacto">3. Formulario directo de contacto</a></li>
+            </ul>
+        </nav>
+
+        <!-- Sección 1: Perfil profesional y listas de estudios -->
+        <section id="perfil" style="margin-top: 40px;">
+            <h2 style="font-size: 1.4rem; color: #1e112c; border-bottom: 1px solid var(--border-color); padding-bottom: 8px; margin-bottom: 15px;">1. Perfil profesional y estudios</h2>
+            <p style="color: var(--text-muted); margin-bottom: 20px;">Desarrolladora con fuertes competencias en maquetación interactiva y diseño basado en sistemas. Experiencia demostrada aplicando metodologías en flujos de diseño interactivos para aplicaciones corporativas de alto nivel.</p>
+            
+            <h4 style="margin-bottom: 10px; color: var(--text-main);">Estudios técnicos realizados:</h4>
+            <!-- Lista Ordenada -->
+            <ol style="padding-left: 20px; color: var(--text-muted); margin-bottom: 20px;">
+                <li><strong>Análisis y Desarrollo de Software (ADSO)</strong> — SENA (Ficha 3312932)</li>
+                <li><strong>Especialización en interacciones UI/UX Premium</strong> — Tech Institute</li>
+                <li><strong>Arquitectura de modelado conceptual de bases de datos (MER)</strong></li>
+            </ol>
+        </section>
+
+        <!-- Sección 2: Tabla de experiencia laboral -->
+        <section id="experiencia" style="margin-top: 40px;">
+            <h2 style="font-size: 1.4rem; color: #1e112c; border-bottom: 1px solid var(--border-color); padding-bottom: 8px; margin-bottom: 15px;">2. Experiencia laboral</h2>
+            
+            <div class="table-responsive">
+                <table>
+                    <thead>
+                        <tr>
+                            <th>Empresa</th>
+                            <th>Cargo desarrollado</th>
+                            <th>Período</th>
+                            <th>Responsabilidades principales</th>
+                        </tr>
+                    </thead>
+                    <tbody>
+                        <tr>
+                            <td><strong>Siigo S.A.</strong></td>
+                            <td>Growth &amp; UI Analyst</td>
+                            <td>2025 — Presente</td>
+                            <td>Optimización de conversiones y refinamiento de la UI de sistemas administrativos globales.</td>
+                        </tr>
+                        <tr>
+                            <td><strong>NeuroSync Tech</strong></td>
+                            <td>Frontend UI Specialist</td>
+                            <td>2024 — 2025</td>
+                            <td>Desarrollo de prototipos funcionales de alta fidelidad con CSS Grid y Flexbox responsivo.</td>
+                        </tr>
+                    </tbody>
+                </table>
+            </div>
+        </section>
+
+        <!-- Sección 3: Formulario de contacto premium en pie de página -->
+        <section id="contacto" style="margin-top: 40px;">
+            <h2 style="font-size: 1.4rem; color: #1e112c; border-bottom: 1px solid var(--border-color); padding-bottom: 8px; margin-bottom: 15px;">3. Formulario de contacto</h2>
+            <p style="font-size: 0.9rem; color: var(--text-muted); margin-bottom: 15px;">Canal exclusivo para proyectos.</p>
+            
+            <form class="contact-form-premium" action="#" method="POST" onsubmit="event.preventDefault(); alert('¡Aplicación enviada con éxito');">
+                <input type="text" placeholder="Nombre completo" required>
+                <input type="email" placeholder="Correo electrónico" required>
+                <textarea rows="4" placeholder="Requerimientos del proyecto" required></textarea>
+                <button type="submit" class="btn-submit-premium">Enviar mensaje</button>
+            </form>
+        </section>
+    </main>
+
+    <footer class="footer-corporate" style="margin-top: 40px;">
+        <p class="copyright" style="text-align: center;">© 2026 Karen Niheidy Pastás Valencia. Todos los derechos reservados.</p>
+        </footer>
+
+</body>
+</html>
